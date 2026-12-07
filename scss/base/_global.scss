@@ -4,8 +4,14 @@
     margin: 0;
 }
 
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 img {
@@ -16,4 +22,3 @@ img {
 a {
     text-decoration: none;
 }
-

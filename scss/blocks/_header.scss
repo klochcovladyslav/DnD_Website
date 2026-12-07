@@ -1,0 +1,42 @@
+@use '../base/variables' as *;
+
+.header {
+
+    background-image: url(/img/panorama_bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    &__navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        position: sticky;
+        top: 0;
+        left: 0;
+
+        background-color: rgba(rgb(1, 2, 39), $alpha: 0.9);
+        box-shadow: inset 0px -1px 1px 1px $dark-color;
+        border-bottom: 2px solid gray;
+    }
+
+    &__brand {
+        display: flex;
+        align-items: center;
+    }
+
+    &__logo {
+        margin-right: 15px;
+    }
+
+    &__name {
+        font-family: $logo-font;
+        color: $golden-brown-color;
+        width: min-content;
+        text-transform: uppercase;
+        font-weight: 500;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+        font-size: 1.25rem;
+    }
+}

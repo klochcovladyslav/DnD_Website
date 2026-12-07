@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  height: auto;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header {
+  background-image: url(/img/panorama_bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.header__navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  left: 0;
+  background-color: rgba(1, 2, 39, 0.9);
+  box-shadow: inset 0px -1px 1px 1px #090D16;
+  border-bottom: 2px solid gray;
+}
+.header__brand {
+  display: flex;
+  align-items: center;
+}
+.header__logo {
+  margin-right: 15px;
+}
+.header__name {
+  font-family: "Cinzel";
+  color: #c8b282;
+  width: -moz-min-content;
+  width: min-content;
+  text-transform: uppercase;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-size: 1.25rem;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+}
+
+.login {
+  width: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.burger {
+  display: none;
+}/*# sourceMappingURL=style.css.map */
