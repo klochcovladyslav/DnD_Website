@@ -1,0 +1,11 @@
+_____________Phase one_____________________________________________________________________________________________
+
+-> next goal - add three html pages with library, spells and bestiary - just mock maquet
+-> next goal - add all textes to all maquets
+-> next goal - add two types of library cards - just link for video or lists of links solo website + dowload one
+-> next goal - add css and make all styles for index.html
+-> next goal - add css and make all styles for library.html
+-> next goal - add css and make all styles for spells.html
+-> next goal - add css and make all styles for bestiary.html
+-> next goal - add nice pictures and images for css and html
+-> next goal - add simple js for burger btn + random for dice rolling

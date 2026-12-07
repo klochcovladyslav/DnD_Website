@@ -15,17 +15,24 @@
 
         <nav class="header__navbar">
 
-            <a class="logo header__logo"><img src="" alt="" class="logo__img"></a>
+            <a class="logo header__logo"><img src="img/logo1.jpg" alt="" class="logo__img">
+                <h2 class="logo__title">Arcane Compendium</h2>
+            </a>
 
             <div class="menu header__menu">
                 <ul class="menu__list">
 
                     <li class="menu__item">
-                        <a href="" class="menu__link"></a>
+                        <a href="" class="menu__link">Library</a>
+                        <a href="" class="menu__link">Spells</a>
+                        <a href="" class="menu__link">Bestiary</a>
+                        <a href="" class="menu__link">DM Stuff</a>
                     </li>
 
                 </ul>
             </div>
+
+            <button class="login header__login"><img src="img/login.png" alt="" class="login__img"></button>
 
             <button class="burger header__burger">
                 <span class="burger__line burger__line--top"></span>
@@ -37,10 +44,12 @@
 
         <div class="header__hero">
 
-            <h1 class="header__title"></h1>
+            <h1 class="header__title">Arcane Compendium</h1>
+            <p class="header__describe">A collection of D&D resourses, homebrew content, ideas and more you need for
+                your next adventure!</p>
             <form action="" class="search-form header__search">
-                <input type="text" class="search-form__input">
                 <button class="search-form__btn"><img src="" alt="" class="search-form__img"></button>
+                <input type="text" class="search-form__input" placeholder="Search through library...">
             </form>
 
         </div>
@@ -52,27 +61,27 @@
         <section class="cards-container">
 
             <div class="card card--grey">
-                <div class="card__img-box"><img src="" alt="" class="card__img"></div>
-                <h2 class="card__title"></h2>
-                <p class="card__description"></p>
+                <div class="card__img-box"><img src="img/library_book.jpg" alt="" class="card__img"></div>
+                <h2 class="card__title">Library</h2>
+                <p class="card__description">Books, homebrew content and guides</p>
             </div>
 
             <div class="card card--blue">
-                <div class="card__img-box"><img src="" alt="" class="card__img"></div>
-                <h2 class="card__title"></h2>
-                <p class="card__description"></p>
+                <div class="card__img-box"><img src="img/spells_book.jpg" alt="" class="card__img"></div>
+                <h2 class="card__title">Spells</h2>
+                <p class="card__description">Browse, filter and discover new spells</p>
             </div>
 
             <div class="card card--cyan">
-                <div class="card__img-box"><img src="" alt="" class="card__img"></div>
-                <h2 class="card__title"></h2>
-                <p class="card__description"></p>
+                <div class="card__img-box"><img src="img/bestie_eye.jpg" alt="" class="card__img"></div>
+                <h2 class="card__title">Bestiary</h2>
+                <p class="card__description">Explore creatures, monsters and NPCs</p>
             </div>
 
             <div class="card card--purple">
-                <div class="card__img-box"><img src="" alt="" class="card__img"></div>
-                <h2 class="card__title"></h2>
-                <p class="card__description"></p>
+                <div class="card__img-box"><img src="img/group_of_dices.jpg" alt="" class="card__img"></div>
+                <h2 class="card__title">DM Stuff</h2>
+                <p class="card__description">Tools, generators and encounter tables for adventure</p>
             </div>
 
         </section>
@@ -80,42 +89,44 @@
         <section class="dashboard">
 
             <div class="recent-changes">
-                <h2 class="recent-changes__title"></h2>
+                <h2 class="recent-changes__title">Recently added</h2>
                 <ul class="recent-changes__list">
 
                     <li class="recent-card">
 
-                        <div class="recent-card__img-box"><img src="" alt="" class="recent-card__img"></div>
-                        <span class="recent-card__badge"></span>
+                        <div class="recent-card__img-box"><img src="" alt="some img" class="recent-card__img"></div>
+                        <span class="recent-card__badge">badge - may delete soon</span>
 
                         <div class="recent-card__text-container">
-                            <h3 class="recent-card__title"></h3>
-                            <p class="recent-card__description"></p>
-                            <div class="recent-card__time"></div>
+                            <h3 class="recent-card__title">card-name</h3>
+                            <p class="recent-card__description">card__description</p>
+                            <div class="recent-card__time">May 17, 2026</div>
                         </div>
+
                     </li>
 
                 </ul>
 
-                <a href="" class="recent-changes__view-all"></a>
+                <a href="" class="recent-changes__view-all">View all recent content</a>
             </div>
 
             <div class="welcome-board">
 
-                <div class="welcome-board__text-container">
-                    <h3 class="welcome-board__title"></h3>
-                    <p class="welcome-board__description"></p>
-                    <button class="welcome-board__btn"></button>
+                <h3 class="welcome-board__title">Welcome Adventurer!</h3>
 
-                    <span class="welcome-board__advice"><a href="" class="welcome-board__link"></a></span>
+                <div class="welcome-board__text-container">
+                    <p class="welcome-board__description">Welcome to my website - you can organise here your adventure:
+                        monsters, languages, NPCs, lore and etc</p>
                 </div>
 
                 <div class="welcome-board__img-box"><img src="" alt="" class="welcome-board__img"></div>
 
+                <button class="welcome-board__btn">Sing in to your account</button>
+
             </div>
 
             <div class="dm-tip">
-                <h2 class="dm-tip__title"></h2>
+                <h2 class="dm-tip__title">DM tip of the day</h2>
                 <p class="dm-tip__description"></p>
             </div>
 
@@ -127,11 +138,11 @@
     <footer class="footer">
 
         <div class="footer__svg-list">
-            <a href="" class="footer__svg-link"></a>
+            <a href="" class="footer__svg-link">discord youtube tg gmail</a>
         </div>
 
         <div class="footer__legal">
-            <p class="footer__rights"></p>
+            <p class="footer__rights">c Arcane Compendium - Credits & Legal</p>
         </div>
 
     </footer>
