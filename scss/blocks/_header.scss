@@ -6,6 +6,7 @@
     background-size: cover;
     background-repeat: no-repeat;
 
+    // navbar
     &__navbar {
         display: flex;
         align-items: center;
@@ -17,26 +18,35 @@
 
         background-color: rgba(rgb(1, 2, 39), $alpha: 0.9);
         box-shadow: inset 0px -1px 1px 1px $dark-color;
-        border-bottom: 2px solid gray;
+        border-bottom: 2px solid $gray-color;
+        padding: 3px 15px;
     }
 
+
+    // navbar has-> brand + menu + login + burger-btn
     &__brand {
         display: flex;
         align-items: center;
     }
 
     &__logo {
-        margin-right: 15px;
+        margin-right: 0.5rem;
     }
 
     &__name {
         font-family: $logo-font;
         color: $golden-brown-color;
-        width: min-content;
-        text-transform: uppercase;
+
+        font-size: 1.2rem;
         font-weight: 500;
         line-height: 1.1;
         letter-spacing: -0.01em;
-        font-size: 1.25rem;
+        text-transform: uppercase;
+
+        width: min-content; // every word - new line
+    }
+
+    &__menu {
+        //TO DO if needed
     }
 }

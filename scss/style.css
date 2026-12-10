@@ -37,37 +37,73 @@ a {
   left: 0;
   background-color: rgba(1, 2, 39, 0.9);
   box-shadow: inset 0px -1px 1px 1px #090D16;
-  border-bottom: 2px solid gray;
+  border-bottom: 2px solid lightslategray;
+  padding: 3px 15px;
 }
 .header__brand {
   display: flex;
   align-items: center;
 }
 .header__logo {
-  margin-right: 15px;
+  margin-right: 0.5rem;
 }
 .header__name {
   font-family: "Cinzel";
   color: #c8b282;
-  width: -moz-min-content;
-  width: min-content;
-  text-transform: uppercase;
+  font-size: 1.2rem;
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.01em;
-  font-size: 1.25rem;
+  text-transform: uppercase;
+  width: -moz-min-content;
+  width: min-content;
+}
+.logo {
+  width: 60px;
+  height: 60px;
 }
 
-.logo {
-  width: 65px;
-  height: 65px;
+.menu__list {
+  display: flex;
+  list-style: none;
+}
+.menu__item {
+  margin: 0px 0.6em;
+  position: relative;
+}
+.menu__item::after {
+  position: absolute;
+  content: "";
+  background-color: #44B0CC;
+  border-radius: 2px;
+  transition: 0.3s;
+  height: 2px;
+  width: 0;
+}
+.menu__item:hover::after {
+  width: 100%;
+  box-shadow: 0px 0px 10px #44B0CC;
+}
+.menu__link {
+  display: block;
+  color: lightslategray;
+  font-family: "Playfair";
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+.menu__link:hover {
+  transform: translateY(-3px);
+  color: #c8b282;
 }
 
 .login {
-  width: 70px;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 40px;
+  background: none;
+  border: none;
+  border-radius: 50%;
 }
 
 .burger {
