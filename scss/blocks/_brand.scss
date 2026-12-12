@@ -1,0 +1,27 @@
+@use '../base/variables' as *;
+
+.brand {
+    display: flex;
+    align-items: center;
+
+    &__logo-box {
+        width: 60px;
+        height: 60px;
+
+        margin-right: 0.5rem;
+    }
+
+    &__name {
+        font-family: $logo-font;
+        color: $golden-brown-color;
+
+        font-size: 1.2rem;
+        font-weight: 500;
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+        text-transform: uppercase;
+
+        width: min-content; // every word - new line
+    }
+
+}

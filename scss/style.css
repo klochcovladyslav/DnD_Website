@@ -24,30 +24,51 @@ a {
 }
 
 .header {
+  display: flex;
+  flex-direction: column;
   background-image: url(/img/panorama_bg.png);
   background-size: cover;
   background-repeat: no-repeat;
+  min-height: 550px;
 }
-.header__navbar {
+.header__hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex: 1;
+}
+.header__hero-content {
+  text-align: center;
+  border-radius: 5px;
+  color: #F5F6F4;
+  max-width: 600px;
+  padding: 1rem;
+}
+.navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  position: sticky;
+  position: fixed;
   top: 0;
   left: 0;
+  width: 100%;
+  backdrop-filter: blur(3px);
   background-color: rgba(1, 2, 39, 0.9);
   box-shadow: inset 0px -1px 1px 1px #090D16;
   border-bottom: 2px solid lightslategray;
   padding: 3px 15px;
 }
-.header__brand {
+.brand {
   display: flex;
   align-items: center;
 }
-.header__logo {
+.brand__logo-box {
+  width: 60px;
+  height: 60px;
   margin-right: 0.5rem;
 }
-.header__name {
+.brand__name {
   font-family: "Cinzel";
   color: #c8b282;
   font-size: 1.2rem;
@@ -57,10 +78,6 @@ a {
   text-transform: uppercase;
   width: -moz-min-content;
   width: min-content;
-}
-.logo {
-  width: 60px;
-  height: 60px;
 }
 
 .menu__list {
@@ -84,16 +101,16 @@ a {
   width: 100%;
   box-shadow: 0px 0px 10px #44B0CC;
 }
+.menu__item:hover .menu__link {
+  transform: translateY(-3px);
+  color: #c8b282;
+}
 .menu__link {
   display: block;
   color: lightslategray;
   font-family: "Playfair";
   font-size: 1.2rem;
   transition: 0.3s;
-}
-.menu__link:hover {
-  transform: translateY(-3px);
-  color: #c8b282;
 }
 
 .login {

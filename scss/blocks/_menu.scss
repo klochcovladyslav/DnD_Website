@@ -31,6 +31,10 @@
             width: 100%;
             box-shadow: 0px 0px 10px $light-blue-color;
         }
+        &:hover .menu__link {
+            transform: translateY(-3px);
+            color: $golden-brown-color;
+        }
     }
 
     &__link {
@@ -41,10 +45,5 @@
         font-size: $link-size;
 
         transition: $seconds-to-transform;
-
-        &:hover {
-            transform: translateY(-3px);
-            color: $golden-brown-color;
-        }
     }
 }

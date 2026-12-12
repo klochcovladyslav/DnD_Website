@@ -1,0 +1,34 @@
+@use '../base/variables' as *;
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    backdrop-filter: blur(3px); //background blur
+    background-color: rgba(rgb(1, 2, 39), $alpha: 0.9);
+    box-shadow: inset 0px -1px 1px 1px $dark-color;
+    border-bottom: 2px solid $gray-color;
+    padding: 3px 15px;
+
+    &__brand {
+        //TO DO if needed
+    }
+
+    &__menu {
+        //TO DO if needed
+    }
+
+    &__login {
+        //TO DO if needed
+    }
+
+    &__burger {
+        //TO DO if needed
+    }
+}
