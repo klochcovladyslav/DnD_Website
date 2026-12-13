@@ -1,9 +1,12 @@
 @use 'base/global';
 
-@use 'blocks/header';
-@use 'blocks/navbar';
-@use 'blocks/brand';
-@use 'blocks/menu';
-@use 'blocks/login';
-@use 'blocks/burger';
-@use 'blocks/search-form';
+@use 'blocks/header/header';
+@use 'blocks/header/navbar';
+@use 'blocks/header/brand';
+@use 'blocks/header/menu';
+@use 'blocks/header/login';
+@use 'blocks/header/burger';
+@use 'blocks/header/search-form';
+
+@use 'blocks/main/main';
+@use 'blocks/main/cards-container';
